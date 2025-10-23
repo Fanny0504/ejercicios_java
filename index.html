@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 2 - Ejercicios Básicos de JavaScript</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    h2 { color: #333; }
+    button { margin: 5px 0; }
+    .oculto { display: none; }
+    .error { color: red; }
+    .exito { color: green; }
+  </style>
+</head>
+<body>
+  <h1>Práctica 2 - JavaScript Básico</h1>
+
+  <!-- 1. Cambiar contenido dinámicamente -->
+  <h2>1. Cambiar contenido dinámicamente</h2>
+  <p id="parrafo1">Texto original</p>
+  <button id="btnCambiarTexto">Cambiar texto</button>
+
+  <!-- 2. Agregar elementos a una lista -->
+  <h2>2. Agregar elementos a una lista</h2>
+  <input type="text" id="inputLista" placeholder="Escribe un elemento">
+  <button id="btnAgregar">Agregar</button>
+  <ul id="lista"></ul>
+
+  <!-- 3. Mostrar/Ocultar contenido -->
+  <h2>3. Mostrar/Ocultar contenido</h2>
+  <div id="bloque">Este es un bloque de texto visible.</div>
+  <button id="btnMostrarOcultar">Mostrar/Ocultar</button>
+
+  <!-- 4. Cambiar estilos con JavaScript -->
+  <h2>4. Cambiar estilos con JavaScript</h2>
+  <p id="colorido">Hazme colorido</p>
+  <button id="btnColor">Cambiar color</button>
+
+  <!-- 5. Contador de clics -->
+  <h2>5. Contador de clics</h2>
+  <button id="btnContador">Haz clic</button>
+  <p>Clics: <span id="contador">0</span></p>
+
+  <!-- 6. Formulario básico con validación -->
+  <h2>6. Formulario básico con validación</h2>
+  <form id="formulario">
+    <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+    <button type="submit">Enviar</button>
+  </form>
+  <p id="mensaje"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
